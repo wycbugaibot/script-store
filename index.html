@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScriptStore - 脚本工具售卖</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #fff; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid #333; }
+        .logo { font-size: 24px; font-weight: bold; color: #10b981; }
+        nav a { color: #888; text-decoration: none; margin-left: 20px; }
+        nav a:hover { color: #10b981; }
+        .hero { text-align: center; padding: 80px 0; }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; }
+        .hero h1 span { color: #10b981; }
+        .hero p { font-size: 18px; color: #888; margin-bottom: 40px; }
+        .btn { display: inline-block; padding: 12px 32px; background: #10b981; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; }
+        .btn:hover { background: #059669; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 40px 0; }
+        .feature { background: #1a1a1a; padding: 30px; border-radius: 12px; border: 1px solid #333; }
+        .feature h3 { color: #10b981; margin-bottom: 10px; }
+        .feature p { color: #888; }
+        .products { padding: 40px 0; }
+        .products h2 { margin-bottom: 30px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .product-card { background: #1a1a1a; border-radius: 12px; overflow: hidden; border: 1px solid #333; }
+        .product-card .preview { height: 160px; background: linear-gradient(135deg, #1a1a1a, #2a2a2a); display: flex; align-items: center; justify-content: center; }
+        .product-card .info { padding: 20px; }
+        .product-card h3 { margin-bottom: 10px; }
+        .product-card p { color: #888; font-size: 14px; margin-bottom: 15px; }
+        .product-card .price { font-size: 24px; color: #10b981; font-weight: bold; }
+        .product-card .btn { display: block; text-align: center; margin-top: 15px; }
+        footer { text-align: center; padding: 40px; color: #666; border-top: 1px solid #333; margin-top: 60px; }
+        .tag { display: inline-block; padding: 4px 12px; background: #333; border-radius: 20px; font-size: 12px; margin-right: 8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">⚡ ScriptStore</div>
+            <nav>
+                <a href="#">首页</a>
+                <a href="#">探索</a>
+                <a href="#">发布</a>
+                <a href="#">登录</a>
+            </nav>
+        </header>
+        
+        <section class="hero">
+            <h1>开发者的 <span>脚本工具</span> 市场</h1>
+            <p>发现并购买高质量脚本、命令行工具和自动化方案</p>
+            <a href="#" class="btn">开始探索 →</a>
+        </section>
+        
+        <section class="features">
+            <div class="feature">
+                <h3>🤖 Agent 友好</h3>
+                <p>原生支持 A2A 协议，AI Agent 可自动发现、购买和使用工具</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ 开箱即用</h3>
+                <p>所有脚本经过测试，配有详细文档和示例</p>
+            </div>
+            <div class="feature">
+                <h3>💎 付费定制</h3>
+                <p>支持定制开发，满足个性化需求</p>
+            </div>
+        </section>
+        
+        <section class="products">
+            <h2>🔥 热门脚本</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="preview">📁</div>
+                    <div class="info">
+                        <h3>批量文件重命名工具</h3>
+                        <p>支持正则表达式、预览、重做</p>
+                        <span class="tag">文件处理</span>
+                        <span class="tag">免费</span>
+                        <div class="price">免费</div>
+                        <a href="#" class="btn">获取</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="preview">🔍</div>
+                    <div class="info">
+                        <h3>API 测试模板合集</h3>
+                        <p>100+ 常用 API 测试场景</p>
+                        <span class="tag">开发</span>
+                        <span class="tag">¥9.9</span>
+                        <div class="price">¥9.9</div>
+                        <a href="#" class="btn">购买</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="preview">📊</div>
+                    <div class="info">
+                        <h3>日志分析工具</h3>
+                        <p>自动解析、统计、可视化日志</p>
+                        <span class="tag">运维</span>
+                        <span class="tag">¥29</span>
+                        <div class="price">¥29</div>
+                        <a href="#" class="btn">购买</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="preview">🌐</div>
+                    <div class="info">
+                        <h3>网页批量截图</h3>
+                        <p>自动批量截图，支持延迟加载</p>
+                        <span class="tag">自动化</span>
+                        <span class="tag">¥19</span>
+                        <div class="price">¥19</div>
+                        <a href="#" class="btn">购买</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2026 ScriptStore - 让开发更高效</p>
+        </footer>
+    </div>
+</body>
+</html>
